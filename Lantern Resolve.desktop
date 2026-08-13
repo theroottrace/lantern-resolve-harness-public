@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Lantern Resolve
+Comment=Launch Lantern Resolve testing suite
+Exec=bash -c 'cd ~/lantern-resolve-harness && ./stop_lantern.sh 2>/dev/null; sleep 0.3; ./launch_lantern.sh'
+Icon=lantern_resolve.png
+Terminal=false
+Categories=Development;
+StartupNotify=false
